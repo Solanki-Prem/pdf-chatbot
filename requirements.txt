@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+
+chromadb
+pypdf
+
+# Google Gemini (PaLM) integration
+langchain-google-genai
+
+# Hugging Fce integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+python-dotenv
